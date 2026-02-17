@@ -1,0 +1,16 @@
+# Logs
+logs/
+*.log
+
+# Temp files
+*.tmp
+*.swp
+*.bak
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment configs
+.env
+
